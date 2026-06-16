@@ -10,6 +10,7 @@ def send_products_discord(new):
         {
             "title": product["name"],
             "timestamp": datetime_now,
+            "description": product["url"],
             "image": {"url": product['image']},
             "color": 65280
         }

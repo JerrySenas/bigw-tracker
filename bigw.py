@@ -71,7 +71,7 @@ while True:
             json.dump(recorded_products, products_json, indent=4)
             send_products_discord(new_products)
 
-    print(f"{time.strftime("%H:%M:%S", time.localtime())}: {new_products}")
+    print(f"{time.strftime('%H:%M:%S', time.localtime())}: {new_products}")
 
     time.sleep(max(60 - time.time() + start_time, 0))
     start_time = time.time()
